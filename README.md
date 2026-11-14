@@ -1,4 +1,4 @@
-# Hi, I'm Clinton Chidera 👋
+# Hi, I'm Clinton Chidera
 
 **Frontend Developer → Cybersecurity Professional**  
 Focused on **SOC Operations** · **Threat Detection** · **Incident Response**
@@ -9,7 +9,7 @@ Passionate about building security labs, analyzing threats, and understanding at
   <img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge">
 </a>
 
-## 🧑‍💻 About Me
+## About Me
 
 I'm an **ALX-trained** and **Cisco-certified** technology professional with a strong foundation in cybersecurity, networking, and problem-solving.
 
@@ -23,7 +23,7 @@ Currently building hands-on experience in:
 
 ---
 
-## 🎯 Career Objective
+##  Career Objective
 
 Seeking a **Tier 1 SOC Analyst** role where I can apply:
 - Hands-on experience with **SIEM tools** and **log analysis**
@@ -33,7 +33,7 @@ Seeking a **Tier 1 SOC Analyst** role where I can apply:
 
 ---
 
-## 🛠️ Tools
+##  Tools
 
 ### Network
 ![Wireshark](https://img.shields.io/badge/-Wireshark-1679A7?&style=for-the-badge&logo=Wireshark&logoColor=white)
@@ -53,9 +53,9 @@ Seeking a **Tier 1 SOC Analyst** role where I can apply:
 
 ---
 
-## 📂 Projects
+##  Projects
 
-### 🔍 Detection Lab
+###  Detection Lab
 > Simulated SOC environment for monitoring and analyzing network traffic.
 
 - **Tools:** Splunk, Wireshark
@@ -63,7 +63,7 @@ Seeking a **Tier 1 SOC Analyst** role where I can apply:
 
 ---
 
-### ⚙️ SOC Automation Lab
+###  SOC Automation Lab
 > Automated workflows for incident detection and response.
 
 - **Tools:** Shuffle SOAR, TheHive
@@ -71,7 +71,7 @@ Seeking a **Tier 1 SOC Analyst** role where I can apply:
 
 ---
 
-### 🧨 Penetration Testing Practice
+###  Penetration Testing Practice
 > Basic penetration testing and vulnerability scanning exercises.
 
 - **Tools:** Nmap, Burp Suite
@@ -79,7 +79,7 @@ Seeking a **Tier 1 SOC Analyst** role where I can apply:
 
 ---
 
-## 📋 Skills
+##  Skills
 
 | Skill | Associated Project |
 |---|---|
@@ -104,7 +104,7 @@ Seeking a **Tier 1 SOC Analyst** role where I can apply:
  
 ---
 
-## 🏅 Certifications
+##  Certifications
 
 <a href="https://www.credly.com/badges/fe89087e-641b-4521-89f6-3103d601da42/public_url">
   <img width="120" src="https://github.com/user-attachments/assets/5dd69d64-b731-4759-a5dc-9e3070aad664" alt="Cisco Introduction to Cybersecurity" />
