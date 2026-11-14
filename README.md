@@ -1,6 +1,6 @@
 # Hi, I'm Clinton Chidera
 
-**Frontend Developer → Cybersecurity Professional**  
+**Frontend Developer - Cybersecurity Professional**  
 Focused on **SOC Operations** · **Threat Detection** · **Incident Response**
 
 Passionate about building security labs, analyzing threats, and understanding attacker behavior.
