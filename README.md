@@ -90,6 +90,7 @@ Seeking a **Tier 1 SOC Analyst** role where I can apply:
 | Case Management with TheHive | SOC Automation Lab |
 | Scripting & Automation for Threat Mitigation | SOC Automation Lab |
 |Web Application Security
+| Soc Project | <a href ="https://github.com/Govamarket/My-Soc-Analyst-tier-L1-Portfolio-Project">Soc tier L1 Project</a> | |
 
 - [Vulnerability Summary](https://github.com/Govamarket/Ctf-writeups/blob/main/README.md)
 - [Coupon Redemption](https://github.com/Govamarket/Coupon-Redemption/blob/main/README.md)
