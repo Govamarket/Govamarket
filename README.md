@@ -21,6 +21,8 @@ Currently building hands-on experience in:
 - 🌐 Networking & Traffic Analysis
 - 🧪 Security Labs & Simulations
 - 📧 Email Security
+- 🎣 Phishing Intelligence & Investigation
+- 🌍 URL and IP Reputation Analysis
 - 🔍 Threat Intelligence & IOC Analysis
 - 🚨 Alert Triage & Incident Response
 
@@ -31,7 +33,8 @@ Currently building hands-on experience in:
 Seeking a **Tier 1 SOC Analyst** role where I can apply:
 - Hands-on experience with **SIEM tools** and **log analysis**
 - Practical exposure to **threat detection**, alert triage, and incident response
-- Email security and phishing investigation skills
+- Email security, phishing investigation, and email header analysis skills
+- Phishing intelligence and URL/IP reputation analysis
 - Threat intelligence and IOC enrichment using open-source and commercial platforms
 - A strong foundation in **JavaScript**, **React**, and system logic
 - Continuous learning through **labs** and **real-world simulations**
@@ -54,17 +57,24 @@ Seeking a **Tier 1 SOC Analyst** role where I can apply:
 ![Microsoft Sentinel](https://img.shields.io/badge/-Microsoft_Sentinel-0078D4?&style=for-the-badge&logo=Microsoft&logoColor=white)
 ![Splunk](https://img.shields.io/badge/-Splunk-000000?&style=for-the-badge&logo=splunk&logoColor=white)
 ![Elastic](https://img.shields.io/badge/-Elastic-005571?&style=for-the-badge&logo=elastic&logoColor=white)
+![Wazuh](https://img.shields.io/badge/-Wazuh-3A6B7A?&style=for-the-badge&logo=wazuh&logoColor=white)
 ![Loggly](https://img.shields.io/badge/-Loggly-6366F1?&style=for-the-badge&logo=solarwinds&logoColor=white)
 
-### Email Security
+### Email Security & Phishing
 ![Microsoft Defender for Office 365](https://img.shields.io/badge/-Microsoft_Defender_for_Office_365-0078D4?&style=for-the-badge&logo=Microsoft&logoColor=white)
 ![Proofpoint](https://img.shields.io/badge/-Proofpoint-6C3AE2?&style=for-the-badge&logo=proofpoint&logoColor=white)
 ![Mimecast](https://img.shields.io/badge/-Mimecast-FF6B00?&style=for-the-badge&logo=mimecast&logoColor=white)
-![AbuseIPDB](https://img.shields.io/badge/-AbuseIPDB-5A67D8?&style=for-the-badge&logo=abuseipdb&logoColor=white)
+![Gophish](https://img.shields.io/badge/-Gophish-DB4437?&style=for-the-badge&logo=google&logoColor=white)
+![Google Message Header Analyzer](https://img.shields.io/badge/-Google_Message_Header_Analyzer-4285F4?&style=for-the-badge&logo=google&logoColor=white)
+![Mailtoolbox Header Analyzer](https://img.shields.io/badge/-Mailtoolbox_Header_Analyzer-4A5568?&style=for-the-badge&logo=maildotru&logoColor=white)
 
-### Threat Intelligence
+### Threat Intelligence & Reputation Analysis
 ![VirusTotal](https://img.shields.io/badge/-VirusTotal-394EFF?&style=for-the-badge&logo=virustotal&logoColor=white)
 ![AlienVault OTX](https://img.shields.io/badge/-AlienVault_OTX-FF5F00?&style=for-the-badge&logo=alienvault&logoColor=white)
+![urlscan.io](https://img.shields.io/badge/-urlscan.io-2B6CB0?&style=for-the-badge&logo=googlechrome&logoColor=white)
+![AbuseIPDB](https://img.shields.io/badge/-AbuseIPDB-5A67D8?&style=for-the-badge&logo=abuseipdb&logoColor=white)
+![Phishing Intelligence](https://img.shields.io/badge/-Phishing_Intelligence-DC2626?&style=for-the-badge&logo=target&logoColor=white)
+![URL & IP Reputation Analysis](https://img.shields.io/badge/-URL_%26_IP_Reputation_Analysis-0F766E?&style=for-the-badge&logo=shield&logoColor=white)
 ![MITRE ATT&CK](https://img.shields.io/badge/-MITRE_ATT&CK-9A1A1A?&style=for-the-badge&logo=mitre&logoColor=white)
 ![MalwareBazaar](https://img.shields.io/badge/-MalwareBazaar-F2C94C?&style=for-the-badge&logo=malwarebazaar&logoColor=black)
 ![MISP](https://img.shields.io/badge/-MISP-1F1F1F?&style=for-the-badge&logo=misp&logoColor=white)
@@ -73,6 +83,7 @@ Seeking a **Tier 1 SOC Analyst** role where I can apply:
 ![YARA](https://img.shields.io/badge/-YARA-005A9C?&style=for-the-badge&logo=yara&logoColor=white)
 ![Hybrid Analysis](https://img.shields.io/badge/-Hybrid_Analysis-1A73E8?&style=for-the-badge&logo=hybrid-analysis&logoColor=white)
 ![ANY.RUN](https://img.shields.io/badge/-ANY.RUN-7B61FF?&style=for-the-badge&logo=anydesk&logoColor=white)
+![Filescan.io](https://img.shields.io/badge/-Filescan.io-5B4B8A?&style=for-the-badge&logo=files&logoColor=white)
 ![CyberChef](https://img.shields.io/badge/-CyberChef-FF9D00?&style=for-the-badge&logo=c&logoColor=black)
 
 ### Alert Triage & Incident Response
@@ -116,6 +127,9 @@ Seeking a **Tier 1 SOC Analyst** role where I can apply:
 | SIEM Implementation & Log Analysis | [Detection Lab](https://github.com/Govamarket/GovaLab-SOC-Lab-Log-Management-with-Loggly-NXLog/blob/main/README.md) |
 | Network Traffic Monitoring & Attack Detection | Detection Lab |
 | Email Security & Phishing Analysis | Email Security Lab |
+| Email Header Analysis | Email Security Lab |
+| Phishing Intelligence & Investigation | Threat Intelligence Lab |
+| URL and IP Reputation Analysis | Threat Intelligence Lab |
 | Threat Intelligence & IOC Enrichment | Threat Intelligence Lab |
 | Alert Triage & Priority Assignment | SOC Operations Lab |
 | Security Automation with Shuffle SOAR | SOC Automation Lab |
