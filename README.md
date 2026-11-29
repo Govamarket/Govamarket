@@ -166,7 +166,7 @@ Seeking a **Tier 1 SOC Analyst** role where I can apply:
 </a>
 
 <br><br>
-
+&nbsp
 <img width="600" src="https://github.com/user-attachments/assets/d4c843fa-6b22-4a6d-9094-caac68c65475" alt="ALX Cybersecurity Certificate" />
 
 ---
