@@ -126,9 +126,9 @@ Seeking a **Tier 1 SOC Analyst** role where I can apply:
 |---|---|
 | SIEM Implementation & Log Analysis | [Detection Lab](https://github.com/Govamarket/GovaLab-SOC-Lab-Log-Management-with-Loggly-NXLog/blob/main/README.md) |
 | Network Traffic Monitoring & Attack Detection | Detection Lab |
-| Email Security & Phishing Analysis | Email Security Lab |
-| Email Header Analysis | Email Security Lab |
-| Phishing Intelligence & Investigation | Threat Intelligence Lab |
+| Email Security & Phishing Analysis | Email Security Lab (https://github.com/Govamarket/My-Soc-Analyst-tier-L1-Portfolio-Project)|
+| Email Header Analysis | Email Security Lab (https://github.com/Govamarket/My-Soc-Analyst-tier-L1-Portfolio-Project)|
+| Phishing Intelligence & Investigation | Threat Intelligence Lab | 
 | URL and IP Reputation Analysis | Threat Intelligence Lab |
 | Threat Intelligence & IOC Enrichment | Threat Intelligence Lab |
 | Alert Triage & Priority Assignment | SOC Operations Lab |
@@ -136,7 +136,7 @@ Seeking a **Tier 1 SOC Analyst** role where I can apply:
 | Incident Response Planning & Execution | SOC Automation Lab |
 | Case Management with TheHive | SOC Automation Lab |
 | Scripting & Automation for Threat Mitigation | SOC Automation Lab |
-| Web Application Security | [SOC Tier L1 Project](https://github.com/Govamarket/My-Soc-Analyst-tier-L1-Portfolio-Project) |
+| Web Application Security | [SOC Tier L1 Project] |
 
 - [Vulnerability Summary](https://github.com/Govamarket/Ctf-writeups/blob/main/README.md)
 - [Coupon Redemption](https://github.com/Govamarket/Coupon-Redemption/blob/main/README.md)
