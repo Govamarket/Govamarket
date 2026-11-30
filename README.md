@@ -124,10 +124,10 @@ Seeking a **Tier 1 SOC Analyst** role where I can apply:
 
 | Skill | Associated Project |
 |---|---|
-| SIEM Implementation & Log Analysis | <a href ="https://github.com/Govamarket/GovaLab-SOC-Lab-Log-Management-with-Loggly-NXLog/blob/main/README.md">[Detection Lab]</a> |
+| SIEM Implementation & Log Analysis | <a href="https://github.com/Govamarket/GovaLab-SOC-Lab-Log-Management-with-Loggly-NXLog/blob/main/README.md">[Detection Lab]</a> |
 | Network Traffic Monitoring & Attack Detection | Detection Lab |
 | Email Security & Phishing Analysis | <a href="https://github.com/Govamarket/My-Soc-Analyst-tier-L1-Portfolio-Project">Email Security Lab</a>|
-| Email Header Analysis |  <href ="https://github.com/Govamarket/My-Soc-Analyst-tier-L1-Portfolio-Project">Email Security Lab</a>|
+| Email Header Analysis | <a href="https://github.com/Govamarket/My-Soc-Analyst-tier-L1-Portfolio-Project">Email Security Lab</a> |
 | Phishing Intelligence & Investigation | Threat Intelligence Lab | 
 | URL and IP Reputation Analysis | Threat Intelligence Lab |
 | Threat Intelligence & IOC Enrichment | Threat Intelligence Lab |
@@ -161,7 +161,7 @@ Seeking a **Tier 1 SOC Analyst** role where I can apply:
   <img width="120" src="https://github.com/user-attachments/assets/a1f9af49-8d5d-4e6d-bbaa-4edd038d9039" alt="Cisco Certification" />
 </a>
 &nbsp;
-<a href="https://www.credly.com/badges/1cc1e4df-7a3a-45fc-b1d1-ede02cdfe713/public_url">
+<a href="https://www.credly.com/badges/1cc1e4df-1b6c-4b8d-8106-e664bbd790df/1">
   <img width="120" src="https://github.com/user-attachments/assets/1d007ab2-4a54-4f8a-8106-e664bbd790df" alt="Network Defense" />
 </a>
 
