@@ -130,7 +130,7 @@ Seeking a **Tier 1 SOC Analyst** role where I can apply:
 | Email Header Analysis | <a href="https://github.com/Govamarket/My-Soc-Analyst-tier-L1-Portfolio-Project">Email Security Lab</a> |
 | Phishing Intelligence & Investigation | Threat Intelligence Lab | 
 | URL and IP Reputation Analysis | Threat Intelligence Lab |
-| Threat Intelligence & IOC Enrichment | Threat Intelligence Lab | <a href="https://github.com/Govamarket/SECURITY_REPORT.md/blob/main/README.md">Security-Report</a> |
+| Threat Intelligence & IOC Enrichment | Threat Intelligence Lab — <a href="https://github.com/Govamarket/SECURITY_REPORT.md/blob/main/README.md">Security-Report</a> |
 | Alert Triage & Priority Assignment | SOC Operations Lab |
 | Security Automation with Shuffle SOAR | SOC Automation Lab |
 | Incident Response Planning & Execution | SOC Automation Lab |
