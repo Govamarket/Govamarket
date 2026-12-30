@@ -144,6 +144,7 @@ Seeking a **Tier 1 SOC Analyst** role where I can apply:
 - [Backup File Exposure Vulnerability Report](https://github.com/Govamarket/Backup-File-Exposure-Vulnerability-Report)
 - [Security Assessment Report (Misconfiguration)](https://github.com/Govamarket/Security-Assessment-Report-MISCONFIG2)
 - [LFI Vulnerability Assessment Report](https://github.com/Govamarket/LFI-Vulnerability-Assessment-Report)
+- [Security Report](https://github.com/Govamarket/SECURITY_REPORT.md/blob/main/README.md)
 
 ### Broken Access Control
 - Path Traversal: [Write-up](https://github.com/Govamarket/Path-Traversal-Vulnerability-Write-Up/blob/main/README.md)
